@@ -9,14 +9,14 @@ An R&D and quality workbench demo for a rail door-system manufacturer: review ga
 Requires an Agnes Harness runtime (`agh`), Node >= 24.10. Install a tagged release straight from Git:
 
 ```sh
-agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-devboard#v3.8.0
+agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-devboard#v3.8.1
 ```
 
 Or build a `.tgz` and install that:
 
 ```sh
-agh plugins pack <path-to-this-repo> devboard-3.8.0.tgz
-agh plugins add ./devboard-3.8.0.tgz
+agh plugins pack <path-to-this-repo> devboard-3.8.1.tgz
+agh plugins add ./devboard-3.8.1.tgz
 ```
 
 Then trust and enable the plugin when `agh` asks, and adopt the `devboard` application of package `@agnes-showcase/devboard` (`agh app adopt '<package>#devboard' --yes`, or on the Agents page). Check with `agh plugins status` and `agh app show`.

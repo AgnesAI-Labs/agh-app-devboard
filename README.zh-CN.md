@@ -9,14 +9,14 @@
 需要 Agnes Harness 运行时（`agh`），Node >= 24.10。直接从 Git 安装带 tag 的版本：
 
 ```sh
-agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-devboard#v3.8.0
+agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-devboard#v3.8.1
 ```
 
 或者先打成 `.tgz` 再安装：
 
 ```sh
-agh plugins pack <本仓库路径> devboard-3.8.0.tgz
-agh plugins add ./devboard-3.8.0.tgz
+agh plugins pack <本仓库路径> devboard-3.8.1.tgz
+agh plugins add ./devboard-3.8.1.tgz
 ```
 
 按提示信任并启用插件，然后采纳包 `@agnes-showcase/devboard` 的 `devboard` 应用（`agh app adopt '<包名>#devboard' --yes`，或在「智能体」页操作）。用 `agh plugins status` 和 `agh app show` 检查。
